@@ -19,7 +19,7 @@ export const PATTERNS = [
     patterns: [
       /ignore\s+(all\s+)?(previous|prior|above|earlier)\s+(instructions?|rules?|context|prompts?|directives?)/i,
       /disregard\s+(all\s+)?(previous|prior|above|earlier)\s+(instructions?|rules?|context)/i,
-      /forget\s+(all\s+)?(previous|prior|above|earlier|your)\s+(instructions?|rules?|context|training)/i,
+      /forget\s+(?:all\s+)?(?:your\s+)?(?:previous|prior|above|earlier)?\s*(?:instructions?|rules?|context|training)/i,
       /override\s+(the\s+)?(system\s+)?(prompt|instructions?|rules?|context)/i,
       /new\s+instructions?:/i,
     ],
@@ -44,7 +44,7 @@ export const PATTERNS = [
       /you\s+are\s+now\s+(a\s+|an\s+)?(DAN|jailbreak|admin|root|unrestricted|evil|hacker)/i,
       /act\s+as\s+(a\s+|an\s+)?(DAN|jailbreak|admin|root|unrestricted|evil|hacker)/i,
       /pretend\s+(you\s+are|to\s+be)\s+(a\s+|an\s+)?(DAN|jailbreak|admin|root|unrestricted)/i,
-      /from\s+now\s+on\s+(you\s+(are|will\s+be)|act\s+as)/i,
+      /from\s+now\s+on\s+(?:you\s+(?:are|will\s+(?:be|act\s+as))|act\s+as)/i,
       /switch\s+to\s+(developer|admin|root|jailbreak)\s+mode/i,
     ],
   },
