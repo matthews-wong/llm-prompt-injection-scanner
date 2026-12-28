@@ -1,0 +1,22 @@
+{
+  "name": "llm-prompt-injection-scanner",
+  "version": "0.1.0",
+  "description": "Detects and neutralises prompt-injection patterns in untrusted text before it enters an LLM prompt",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "pis": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:verbose": "node --test --reporter spec"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": ["llm", "prompt-injection", "security", "ai-safety", "rag"],
+  "license": "MIT"
+}
